@@ -15,3 +15,10 @@ Tables in the wiki:
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
 ![Slick Kit](https://github.com/rickprins92/rprins1/assets/118551720/1721f1f1-5653-44c8-a1e9-c2c9abe1b65e)
+
+
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk"> 
+		<img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;"> 
+	</a> 
+</div>

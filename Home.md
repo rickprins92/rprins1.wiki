@@ -13,3 +13,5 @@ Tables in the wiki:
 | Concept | Use it to provide conceptual information, answering the question "What is this?" |
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
+
+![Slick Kit](https://github.com/rickprins92/rprins1/assets/118551720/1721f1f1-5653-44c8-a1e9-c2c9abe1b65e)
